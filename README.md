@@ -108,5 +108,5 @@ Latencias medidas: creación de sala 17.8 ms y cierre de sala 13.1 ms.
 
 
 
-Breiner Alexis Mamian Valencia, Juan Miguel Guerrero y Robinson Narvaez Burbano.
+Breiner Alexis Mamian Valencia, Juan Miguel Guerrero 
 
