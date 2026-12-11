@@ -1,0 +1,12 @@
+{
+  "name": "secucom-consola",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "mediasoup-client": "^3.7.0",
+    "socket.io-client": "^4.7.5"
+  },
+  "devDependencies": {
+    "esbuild": "^0.21.0"
+  }
+}

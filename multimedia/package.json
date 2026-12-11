@@ -1,0 +1,12 @@
+{
+  "name": "secucom-multimedia",
+  "version": "1.0.0",
+  "main": "server.js",
+  "dependencies": {
+    "mediasoup": "^3.14.0",
+    "socket.io": "^4.7.5"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.7.5"
+  }
+}
